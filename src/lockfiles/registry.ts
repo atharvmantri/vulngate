@@ -2,11 +2,12 @@ import path from "node:path";
 import type { LockfileAdapter } from "../types.js";
 import { CargoGoModLockfileAdapter } from "./cargo-gomod.js";
 import { ComposerLockfileAdapter } from "./composer.js";
-import { CppLockfileAdapter } from "./cpp.js";
 import { DartLockfileAdapter } from "./dart.js";
 import { ElixirLockfileAdapter } from "./elixir.js";
 import { DenoLockfileAdapter } from "./deno.js";
 import { JvmLockfileAdapter } from "./maven-gradle.js";
+import { NugetLockfileAdapter } from "./nuget.js";
+import { CppLockfileAdapter } from "./cpp.js";
 import { NpmLockfileAdapter } from "./npm.js";
 import { PythonLockfileAdapter } from "./python.js";
 import { RubyLockfileAdapter } from "./ruby.js";
@@ -41,6 +42,7 @@ export function createDefaultLockfileRegistry(): LockfileRegistry {
   reg.register(new DartLockfileAdapter());
   reg.register(new ElixirLockfileAdapter());
   reg.register(new DenoLockfileAdapter());
+  reg.register(new NugetLockfileAdapter());
   reg.register(new CppLockfileAdapter());
   return reg;
 }
