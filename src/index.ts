@@ -29,6 +29,7 @@ export { JvmLockfileAdapter } from "./lockfiles/maven-gradle.js";
 export { ComposerLockfileAdapter } from "./lockfiles/composer.js";
 export { RubyLockfileAdapter } from "./lockfiles/ruby.js";
 export { YarnLockfileAdapter } from "./lockfiles/yarn.js";
+export { NugetLockfileAdapter } from "./lockfiles/nuget.js";
 export { DartLockfileAdapter } from "./lockfiles/dart.js";
 export { ElixirLockfileAdapter } from "./lockfiles/elixir.js";
 export { DenoLockfileAdapter } from "./lockfiles/deno.js";
