@@ -4,6 +4,7 @@ import { CargoGoModLockfileAdapter } from "./cargo-gomod.js";
 import { ComposerLockfileAdapter } from "./composer.js";
 import { DartLockfileAdapter } from "./dart.js";
 import { ElixirLockfileAdapter } from "./elixir.js";
+import { DenoLockfileAdapter } from "./deno.js";
 import { JvmLockfileAdapter } from "./maven-gradle.js";
 import { NpmLockfileAdapter } from "./npm.js";
 import { PythonLockfileAdapter } from "./python.js";
@@ -38,5 +39,6 @@ export function createDefaultLockfileRegistry(): LockfileRegistry {
   reg.register(new YarnLockfileAdapter());
   reg.register(new DartLockfileAdapter());
   reg.register(new ElixirLockfileAdapter());
+  reg.register(new DenoLockfileAdapter());
   return reg;
 }
