@@ -31,6 +31,7 @@ export { RubyLockfileAdapter } from "./lockfiles/ruby.js";
 export { YarnLockfileAdapter } from "./lockfiles/yarn.js";
 export { NugetLockfileAdapter } from "./lockfiles/nuget.js";
 export { DartLockfileAdapter } from "./lockfiles/dart.js";
+export { CppLockfileAdapter } from "./lockfiles/cpp.js";
 export { ElixirLockfileAdapter } from "./lockfiles/elixir.js";
 export { DenoLockfileAdapter } from "./lockfiles/deno.js";
 export { loadPolicy, discoverPolicy, applyPolicyToReport, type VulnGatePolicy } from "./policy.js";
