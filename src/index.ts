@@ -30,6 +30,7 @@ export { ComposerLockfileAdapter } from "./lockfiles/composer.js";
 export { RubyLockfileAdapter } from "./lockfiles/ruby.js";
 export { YarnLockfileAdapter } from "./lockfiles/yarn.js";
 export { DartLockfileAdapter } from "./lockfiles/dart.js";
+export { ElixirLockfileAdapter } from "./lockfiles/elixir.js";
 export { loadPolicy, discoverPolicy, applyPolicyToReport, type VulnGatePolicy } from "./policy.js";
 export { renderMarkdownCard } from "./reporters/markdown.js";
 export { renderTerminalReport } from "./reporters/terminal.js";
