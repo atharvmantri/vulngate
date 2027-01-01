@@ -10,6 +10,7 @@ import { PythonAdapter } from "./python.js";
 import { RubyAdapter } from "./ruby.js";
 import { RustAdapter } from "./rust.js";
 import { ShellAdapter } from "./shell.js";
+import { SolidityAdapter } from "./solidity.js";
 import { SwiftAdapter } from "./swift.js";
 import { TerraformAdapter } from "./terraform.js";
 import { TypeScriptJavaScriptAdapter } from "./ts-js.js";
@@ -46,5 +47,6 @@ export function createDefaultLanguageRegistry(): LanguageRegistry {
   reg.register(new KotlinAdapter());
   reg.register(new ShellAdapter());
   reg.register(new TerraformAdapter());
+  reg.register(new SolidityAdapter());
   return reg;
 }
