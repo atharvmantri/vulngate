@@ -20,6 +20,7 @@ export { RubyAdapter } from "./languages/ruby.js";
 export { CSharpAdapter } from "./languages/csharp.js";
 export { KotlinAdapter } from "./languages/kotlin.js";
 export { ShellAdapter } from "./languages/shell.js";
+export { SolidityAdapter } from "./languages/solidity.js";
 export { SwiftAdapter } from "./languages/swift.js";
 export { TerraformAdapter } from "./languages/terraform.js";
 export { createDefaultLockfileRegistry, LockfileRegistry } from "./lockfiles/registry.js";
